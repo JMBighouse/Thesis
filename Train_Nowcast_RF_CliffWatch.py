@@ -14,7 +14,7 @@ Outputs:
   - Publication-ready figures (PNG, 300 DPI)
   - Frozen model for Cliff Watch app deployment (.joblib + .json)
 
-Author: J. Bighouse, USC GIST
+Author: J. Bighouse, USC GIST; AI tools used: Claude Opus 4.5
 Date: December 2025
 ================================================================================
 """
