@@ -6,20 +6,20 @@ Version: 12.31.25 v6 (Ocean-Enhanced Model with 1-Hour Precipitation)
 Author: Janna Michele Bighouse ( AI tools used: Claude Opus 4.5 )
 
 MODEL INFO:
-- Ocean-Enhanced Random Forest with 78 predictors
+- Ocean-Enhanced Random Forest with 77 predictors
 - Trained on 132 samples: 66 landslides + 66 paired controls
 - Validated using 5-fold Spatio-Temporal Cross-Validation (STCV)
-- Mean AUC: 0.946, Accuracy: 91.7%, F1: 0.918
-- Baseline comparison: AUC 0.667 (+27.9% improvement with ocean variables)
+- Mean AUC: 0.952, Accuracy: 92.4%, F1: 0.927
+- Baseline comparison: AUC 0.687 (+0.265 improvement with ocean variables)
 
 FEATURES:
 - Auto-relaunches with correct ArcGIS Python environment
 - Optimal classification threshold from STCV (loaded from config)
 - Risk categories: Low < 0.30, Medium 0.30-0.60, High >= 0.60
 - RAINFALL SAFETY OVERRIDE (based on USGS research):
-  * Elevated: 25mm in 1 hour OR 50mm in 24 hours
-  * High: 38mm in 1 hour OR 75mm in 24 hours
-  * Critical: ≥40mm (1.6 in) in 1 hour OR ≥200mm (8 in) in 7 days
+  * Elevated: ≥25mm (1 in) in 1 hour OR ≥50mm (2 in) in 24 hours
+  * High: ≥38mm (1.5 in) in 1 hour OR ≥75mm (3 in) in 24 hours
+  * Critical: ≥50mm (2 in) in 1 hour OR ≥200mm (8 in) in 7 days
 - Environmental triggers for active warnings
 - CDIP/NDBC wave data with station fallback
 - MRMS precipitation data (1-hour AND 24-hour)
