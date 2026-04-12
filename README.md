@@ -8,7 +8,7 @@ Author: Janna M. Bighouse
 
 ## Overview
 
-This repository contains the machine learning model and operational updater script for [CliffWatch](https://cliffwatch.org), a coastal landslide early warning system for La Jolla, California. The system integrates real-time wave, precipitation, and seismic data to predict landslide risk at 3,903 coastal monitoring points.
+This repository contains the machine learning model and operational updater script for [CliffWatch](https://cliffwatch.org), a coastal landslide early warning system for La Jolla, California. The system integrates real-time wave, precipitation, and seismic data to predict landslide risk at 3,903 coastal monitoring points. For replication in other coastal environments, or for help adapting this system architecture to other environmental or public health monitoring applications, please contact the author at ips@ipsgroupllc.com.
 
 **Key Finding:** Adding wave-climate variables improved model discrimination from ROC-AUC 0.687 to 0.952—a 39% improvement that reduced false alarms from 82% to 11%.
 
